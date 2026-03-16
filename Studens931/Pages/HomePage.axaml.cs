@@ -10,17 +10,21 @@ public partial class HomePage : Window
     {
         InitializeComponent();
         MainControl.Content = new StudentControl();
+        
     }
 
     private void BtnStudents_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        MainControl.Content=new StudentControl();
     }
 
     private void BtnGroups_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        MainControl.Content= new GroupsControl();
     }
 
     private void BtnSpeciality_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        MainControl.Content = new Speciality();
     }
 }

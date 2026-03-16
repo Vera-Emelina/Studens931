@@ -18,19 +18,19 @@
             <RowDefinition Height="80"/>
         </Grid.RowDefinitions>
         <StackPanel Grid.Column="1" Grid.Row="1">
-		    <TextBlock Text="Äîáðî ïîæàëîâàòü!"/>
-            <TextBlock Text="Ëîãèí"/>
+		    <TextBlock Text="Ð”Ð¾Ð±Ñ€Ð¾ Ð¿Ð¾Ð¶Ð°Ð»Ð¾Ð²Ð°Ñ‚ÑŒ!"/>
+            <TextBlock Text="Ð›Ð¾Ð³Ð¸Ð½"/>
             <TextBox x:Name="TxtLogin"  />
-            <TextBlock Text="Ïàðîëü"/>
+            <TextBlock Text="ÐŸÐ°Ñ€Ð¾Ð»ÑŒ"/>
             <TextBox x:Name="TxtPassword"  />
 
         <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center">
-			<Button Content="Àâòîðèçîâàòüñÿ" HorizontalAlignment="Center" Click="Button_Click" Margin="0 20 0 0"/>            
+			<Button Content="ÐÐ²Ñ‚Ð¾Ñ€Ð¸Ð·Ð¾Ð²Ð°Ñ‚ÑŒÑÑ" HorizontalAlignment="Center" Click="Button_Click" Margin="0 20 0 0"/>            
         </StackPanel>
             <TextBlock x:Name="TxtError"/>
         </StackPanel>
         <StackPanel Grid.Column="1" Grid.Row="2" HorizontalAlignment="Center">
-			<TextBlock Text="Íåò àêêàóíòà? Çàðåãèñòðèðóéñÿ" PointerPressed="TextBlock_PointerPressed"/>
+			<TextBlock Text="ÐÐµÑ‚ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°? Ð—Ð°Ñ€ÐµÐ³Ð¸ÑÑ‚Ñ€Ð¸Ñ€ÑƒÐ¹ÑÑ" PointerPressed="TextBlock_PointerPressed"/>
         </StackPanel>
     </Grid>
     

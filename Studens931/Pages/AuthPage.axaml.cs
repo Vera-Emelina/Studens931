@@ -4,6 +4,9 @@ using Avalonia.Markup.Xaml;
 using Studens931.Classes;
 using Studens931.Data;
 using System.Linq;
+using MsBox.Avalonia;
+using MsBox.Avalonia.Enums;
+using System.Threading.Tasks;
 
 namespace Studens931;
 
@@ -28,7 +31,9 @@ public partial class AuthPage : Window
         }
         else
         {
-            //�� ���
+            var box = MessageBoxManager.GetMessageBoxStandard("Ошибка", "Неверный логин или пароль", ButtonEnum.Ok);
+            box.ShowAsync();
+            
         }
     }
 

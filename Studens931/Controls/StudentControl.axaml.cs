@@ -13,7 +13,7 @@ public partial class StudentControl : UserControl
 {
     public StudentControl()
     {
-        //ÎÒÂÅ×ÀÅÒ ÇÀ ÂÛÂÎÄ ÑÏÈÑÊÀ
+        //Ð¾Ñ‚Ð²ÐµÑ‡Ð°ÐµÑ‚ Ð·Ð° Ð²Ñ‹Ð²Ð¾Ð´ ÑÐ¿Ð¸ÑÐºÐ°
         InitializeComponent();
         DgStudents.ItemsSource = ConnectionClass.connect.Users.Include(g => g.IdGroupNavigation).ToList();
         Refresh();

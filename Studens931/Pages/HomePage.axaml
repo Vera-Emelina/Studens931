@@ -7,9 +7,9 @@
         Title="HomePage">
   <Grid Background="LightBlue" RowDefinitions="Auto, *">
 	  <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >
-		  <Button Content="Ñòóäåíòû" x:Name="BtnStudents" Width="150" Click="BtnStudents_Click"  />
-          <Button Content="Ãðóïïû" x:Name="BtnGroups" Width="150" Click="BtnGroups_Click"/>
-          <Button Content="Ñïåöèàëüíîñòè" x:Name="BtnSpeciality" Width="150" Click="BtnSpeciality_Click"/>
+		  <Button Content="Ð¡Ñ‚ÑƒÐ´ÐµÐ½Ñ‚Ñ‹" x:Name="BtnStudents" Width="150" Click="BtnStudents_Click"  />
+          <Button Content="Ð“Ñ€ÑƒÐ¿Ð¿Ñ‹" x:Name="BtnGroups" Width="150" Click="BtnGroups_Click"/>
+          <Button Content="Ð¡Ð¿ÐµÑ†Ð¸Ð°Ð»ÑŒÐ½Ð¾ÑÑ‚Ð¸" x:Name="BtnSpeciality" Width="150" Click="BtnSpeciality_Click"/>
       </StackPanel>
       <ContentControl Name="MainControl" Grid.Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
   </Grid>

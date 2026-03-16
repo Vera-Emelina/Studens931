@@ -10,11 +10,11 @@ namespace Studens931;
 
 public partial class RegistPage : Window
 {
-    //указываем непосредственно таблицу из бд
+    //СѓРєР°Р·С‹РІР°РµРј Р±Рґ
     Data.User user;
     Data.Login login;
 
-    //указываем на элементы в приложении
+    //СѓРєР°Р·С‹РІР°РµРј РЅР° СЌР»РµРјРµРЅС‚ РІ РїСЂРёР»РѕР¶РµРЅРёРё
     public RegistPage(Data.User _user, Data.Login _login)
     {
         InitializeComponent();
@@ -26,13 +26,13 @@ public partial class RegistPage : Window
 
     private void BtnAdd_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
-        //1. Сохранение в таблицу логин и пароль
+        //1. СЃРѕС…СЂР°РЅРµРЅРёРµ РІ С‚Р°Р±Р»РёС†Сѓ Р»РѕРіРёРЅ Рё РїР°СЂРѕР»СЊ
         login.LoginName = TxtLogin.Text;
         login.Password = TxtPassword.Text;
         ConnectionClass.connect.Logins.Add(login);
         ConnectionClass.connect.SaveChanges();
 
-        //2. Сохранение пользователя
+        //2. СЃРѕС…СЂР°РЅРµРЅРёРµ РїРѕР»СЊР·РѕРІР°С‚РµР»СЏ
         user.Fname = TxtSurname.Text;
         user.Name = TxtName.Text;
         user.Patronumic = TxtPatronumic.Text;
@@ -40,7 +40,7 @@ public partial class RegistPage : Window
         user.IdGroup = ((Group)CmbxGroup.SelectedItem).IdGroup;
         
 
-        //внешний ключ берется из новой записи логинов
+        //РІРЅРµС€РЅРёР№ РєР»СЋС‡ Р±РµСЂРµС‚СЃСЏ РёР· РЅРѕРІРѕР№ Р·Р°РїРёСЃРё Р»РѕРіРёРЅРѕРІ
         user.IdLogPass = login.IdLogins;
         ConnectionClass.connect.Users.Add(user);
         ConnectionClass.connect.SaveChanges();
