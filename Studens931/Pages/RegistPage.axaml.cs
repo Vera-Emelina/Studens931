@@ -10,29 +10,29 @@ namespace Studens931;
 
 public partial class RegistPage : Window
 {
-    //указываем бд
+   
     Data.User user;
     Data.Login login;
 
-    //указываем на элемент в приложении
+   
     public RegistPage(Data.User _user, Data.Login _login)
     {
         InitializeComponent();
         user = _user;
         login = _login;
         this.DataContext = user;
-        CmbxGroup.ItemsSource = ConnectionClass.connect.Groups.ToList();
+        CmbxGroup.ItemsSource = ConnectionClass.connect.Group.ToList();
     }
 
     private void BtnAdd_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
-        //1. сохранение в таблицу логин и пароль
+        
         login.LoginName = TxtLogin.Text;
         login.Password = TxtPassword.Text;
         ConnectionClass.connect.Logins.Add(login);
         ConnectionClass.connect.SaveChanges();
 
-        //2. сохранение пользователя
+
         user.Fname = TxtSurname.Text;
         user.Name = TxtName.Text;
         user.Patronumic = TxtPatronumic.Text;
@@ -40,7 +40,7 @@ public partial class RegistPage : Window
         user.IdGroup = ((Group)CmbxGroup.SelectedItem).IdGroup;
         
 
-        //внешний ключ берется из новой записи логинов
+
         user.IdLogPass = login.IdLogins;
         ConnectionClass.connect.Users.Add(user);
         ConnectionClass.connect.SaveChanges();

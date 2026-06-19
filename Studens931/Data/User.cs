@@ -22,4 +22,5 @@ public partial class User
     public virtual Group? IdGroupNavigation { get; set; }
 
     public virtual Login? IdLogPassNavigation { get; set; }
+   
 }

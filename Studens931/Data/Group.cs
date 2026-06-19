@@ -14,4 +14,5 @@ public partial class Group
     public virtual Speciality? IdSpecialityNavigation { get; set; }
 
     public virtual ICollection<User> Users { get; set; } = new List<User>();
+    //public virtual Speciality Speciality { get; set; }
 }

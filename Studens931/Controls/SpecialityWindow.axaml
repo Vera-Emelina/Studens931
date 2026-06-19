@@ -4,6 +4,14 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Studens931.SpecialityWindow"
-        Title="SpecialityWindow">
-  Welcome to Avalonia!
+        Title="Специальности"
+  WindowStartupLocation="CenterOwner">
+	<StackPanel Margin="20" Spacing="10">
+		<TextBlock Text="Название"/>
+		<TextBox x:Name="TxtName"/>
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+			<Button Content="Сохранить" Click="BtnSave_Click"/>
+			<Button Content="Отмена" Click="BtnCancel_Click"/>
+		</StackPanel>
+	</StackPanel>
 </Window>

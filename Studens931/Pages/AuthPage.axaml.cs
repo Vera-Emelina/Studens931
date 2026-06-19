@@ -27,7 +27,7 @@ public partial class AuthPage : Window
         {
             var home = new HomePage();
             home.Show();
-            Close();
+            this.Close();
         }
         else
         {

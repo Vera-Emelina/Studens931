@@ -7,7 +7,7 @@ public partial class Speciality
 {
     public int IdSpeciality { get; set; }
 
-    public string? NameSpeciality { get; set; }
+    public string? NameSpeciality { get; set; } = null;
 
-    public virtual ICollection<Group> Groups { get; set; } = new List<Group>();
+    public virtual ICollection<Group> Groups { get; set; }
 }

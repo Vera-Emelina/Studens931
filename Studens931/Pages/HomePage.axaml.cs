@@ -6,17 +6,19 @@ namespace Studens931;
 
 public partial class HomePage : Window
 {
-    public HomePage()
-    {
-        InitializeComponent();
-        MainControl.Content = new StudentControl();
-        
-    }
+        public static HomePage Instance { get; private set; }
+        public HomePage()
+        {
+            Instance = this;
+            InitializeComponent();
+            MainControl.Content = new StudentControl();
 
-    private void BtnStudents_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
-    {
-        MainControl.Content=new StudentControl();
-    }
+        }
+
+        private void BtnStudents_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            MainControl.Content=new StudentControl();
+        }
 
     private void BtnGroups_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
@@ -25,6 +27,6 @@ public partial class HomePage : Window
 
     private void BtnSpeciality_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
-        MainControl.Content = new Speciality();
+        MainControl.Content = new SpecialityControl();
     }
 }

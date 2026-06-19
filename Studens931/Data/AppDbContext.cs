@@ -15,7 +15,7 @@ public partial class AppDbContext : DbContext
     {
     }
 
-    public virtual DbSet<Group> Groups { get; set; }
+    public virtual DbSet<Group> Group { get; set; }
 
     public virtual DbSet<Login> Logins { get; set; }
 
